@@ -21,6 +21,8 @@ Hospital Segmentation Study
 - RFM Analysis and K-Means Clustering.
 - Readmission and bed occupancy analysis.
 - Business recommendations.
+  
+  [View project on Github](https://github.com/rani-singh-data/Hospital-Segmentation-Study)
 
 Currently Learning
 
