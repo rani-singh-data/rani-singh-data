@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Rani Singh! 👋
 
-<!--
-**rani-singh-data/rani-singh-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Data Science Student at Thakur College, Mumbai.
 
-Here are some ideas to get you started:
+🎯 Aspiring Data Analyst.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Skills
+
+- Python
+- SQL
+- Microsoft Excel
+- Data Analysis
+- Data Visualization
+- Machine Learning
+
+Projects
+
+Hospital Segmentation Study
+
+- Hospital and patient data analysis.
+- RFM Analysis and K-Means Clustering.
+- Readmission and bed occupancy analysis.
+- Business recommendations.
+
+Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Power BI
+
+Career Goal
+
+Looking for opportunities to learn and grow as a Data Analyst.
